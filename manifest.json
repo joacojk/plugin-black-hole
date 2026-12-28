@@ -1,0 +1,9 @@
+{
+  "id": "agujero-negro-3d",
+  "name": "Agujero Negro 3D",
+  "version": "1.0.0",
+  "minAppVersion": "1.4.0",
+  "description": "Tus notas como constelaciones alrededor de un agujero negro que curva la luz.",
+  "author": "joacojk",
+  "isDesktopOnly": true
+}
